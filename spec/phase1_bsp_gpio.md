@@ -9,6 +9,9 @@
   - `components/bsp/CMakeLists.txt`
   - `components/bsp/include/bsp.h`
   - `components/bsp/bsp.c`
+  - `docs/hello_world_main_annotated.md`
+  - `docs/bsp_annotated.md`
+  - `docs/README_phase1.md`
   - `main/hello_world_main.c`
   - `main/CMakeLists.txt`
 - 不修改构建配置文件（如 `sdkconfig`）与测试文件。
@@ -35,3 +38,4 @@
 编码与风格
 - 遵循现有 ESP-IDF C 风格：4 空格缩进，同一行大括号。
 - 仅添加必要注释，避免冗余说明。
+- 逐行学习说明必须以单独文档形式提供（不在源文件内逐行注释）。

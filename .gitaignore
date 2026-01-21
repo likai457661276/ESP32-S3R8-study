@@ -1,0 +1,17 @@
+# ESP-IDF build output
+build/
+
+# ESP-IDF generated/backup config
+sdkconfig.old
+sdkconfig.old.*
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor/OS noise
+.vscode/
+.devcontainer/
+.DS_Store
+Thumbs.db
