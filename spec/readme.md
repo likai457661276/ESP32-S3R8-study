@@ -1,0 +1,21 @@
+# README.md 规范
+
+- 目标文件：仓库根目录 `README.md`。
+- 语言：全文使用简体中文，保留命令/路径为代码字面量。
+- 内容必须包含并以 Markdown 标题组织：
+  - 简介
+  - 功能概览
+  - 配置说明
+  - 构建与烧录
+  - 连接方式说明
+  - 目录结构
+  - 常见问题
+  - 快速上手流程
+  - 参考链接
+- 功能描述需与 `main/hello_world_main.c` 一致：打印 Hello world、芯片信息、Flash 大小、最小堆内存、倒计时重启。
+- 配置说明必须提到 `sdkconfig`、`idf.py menuconfig`、串口与波特率。
+- 构建与烧录命令需包含 `idf.py set-target esp32s3`、`idf.py build`、`idf.py -p COM3 flash`、`idf.py -p COM3 monitor`、`idf.py flash monitor`。
+- 目录结构需包含 `main/hello_world_main.c`、`main/CMakeLists.txt`、`CMakeLists.txt`、`pytest_hello_world.py`、`sdkconfig`、`build/`。
+- 常见问题需包含“现象/可能原因/处理方式”的对照表，至少 4 行。
+- 连接方式说明需覆盖 USB-UART 与 USB Serial/JTAG 两种常见连接路径，并说明常见差异。
+- 快速上手流程需包含一个 ASCII 流程图（代码块）。
